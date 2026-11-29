@@ -61,20 +61,25 @@ const ART = {
 
   wolf(){
     return `
-    <circle cx="110" cy="106" r="88" fill="url(#gGlow)"/>
-    <ellipse cx="110" cy="198" rx="58" ry="9" fill="#000" opacity=".5"/>
-    <path d="M42 168c-14-30 2-70 30-80-6 20-4 40 6 54-16 6-26 16-30 26z" fill="#241f36"/>
-    <path d="M178 168c14-30-2-70-30-80 6 20 4 40-6 54 16 6 26 16 30 26z" fill="#241f36"/>
-    <path d="M56 182c-10-36 6-78 54-78s64 42 54 78c-14 12-94 12-108 0z" fill="url(#wBody)"/>
-    <path d="M70 88 66 46l30 22z" fill="#2c2742"/>
-    <path d="M150 88 154 46l-30 22z" fill="#2c2742"/>
-    <path d="M110 62c26 0 42 20 42 40 0 24-18 42-42 42S68 126 68 102c0-20 16-40 42-40z" fill="url(#wBody)"/>
-    <path d="M110 114c14 0 24 8 24 20 0 12-10 22-24 22s-24-10-24-22c0-12 10-20 24-20z" fill="#1a1526"/>
-    <path d="M86 104l20 6-16 9z" fill="#ff5a4a"/>
-    <path d="M134 104l-20 6 16 9z" fill="#ff5a4a"/>
-    <path d="M88 134h44l-6 12-8-8-8 9-8-9-8 8z" fill="#0a0810"/>
-    <path d="M92 134l3 11M106 134l2 12M120 134l-2 12M130 134l-3 11" stroke="#f0e6d0" stroke-width="3" stroke-linecap="round"/>
-    <path d="M110 58c8 4 14 4 22 0" stroke="#4a4266" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+    <circle cx="110" cy="100" r="92" fill="url(#gGlow)"/>
+    <ellipse cx="110" cy="202" rx="58" ry="8" fill="#000" opacity=".45"/>
+    <path d="M52 198c-10-44 10-82 58-82s68 38 58 82z" fill="url(#wBody)" stroke="#4a4266" stroke-width="1.6"/>
+    <path d="M56 200c18-10 34-14 54-14s36 4 54 14" stroke="#1a1526" stroke-width="3" fill="none" opacity=".7"/>
+    <path d="M60 68 72 20l32 38z" fill="#2c2742" stroke="#5a4c7a" stroke-width="1.6"/>
+    <path d="M160 68 148 20l-32 38z" fill="#2c2742" stroke="#5a4c7a" stroke-width="1.6"/>
+    <path d="M70 64 77 38l18 26z" fill="#6b4a6a" opacity=".8"/>
+    <path d="M150 64 143 38l-18 26z" fill="#6b4a6a" opacity=".8"/>
+    <path d="M110 52c32 0 50 24 50 48 0 16-8 26-18 30l-32 26-32-26c-10-4-18-14-18-30 0-24 18-48 50-48z" fill="url(#wBody)" stroke="#5a4c7a" stroke-width="1.8"/>
+    <path d="M62 96c-12 10-16 24-10 34 9-4 16-14 18-24z" fill="#2c2742" stroke="#4a3a66" stroke-width="1.2"/>
+    <path d="M158 96c12 10 16 24 10 34-9-4-16-14-18-24z" fill="#2c2742" stroke="#4a3a66" stroke-width="1.2"/>
+    <path d="M82 92c8-9 19-9 27 2-9 7-20 7-27-2z" fill="#ff5a4a"/>
+    <path d="M138 92c-8-9-19-9-27 2 9 7 20 7 27-2z" fill="#ff5a4a"/>
+    <circle cx="94" cy="94" r="2.2" fill="#310b0b"/><circle cx="126" cy="94" r="2.2" fill="#310b0b"/>
+    <path d="M110 100c11 0 18 7 18 16 0 11-9 18-18 18s-18-7-18-18c0-9 7-16 18-16z" fill="#1a1526"/>
+    <path d="M110 106l-6 6h12z" fill="#0a0810"/>
+    <path d="M110 118v9M103 128c4 5 10 5 14 0" stroke="#4a3a66" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M101 121l-3 8M119 121l3 8" stroke="#efe6d4" stroke-width="3" stroke-linecap="round"/>
+    <path d="M74 140c8 6 14 14 16 24M146 140c-8 6-14 14-16 24" stroke="#2c2742" stroke-width="3" fill="none" opacity=".75"/>`;
   },
 
   golem(){
@@ -210,25 +215,25 @@ const ART = {
 
   dragon(){
     return `
-    <circle cx="110" cy="100" r="96" fill="url(#gGlow)"/>
-    <ellipse cx="110" cy="202" rx="66" ry="8" fill="#000" opacity=".5"/>
-    <path d="M110 70C76 30 30 40 24 96c-4 40 24 70 60 74z" fill="#2a1d44"/>
-    <path d="M110 70c34-40 80-30 86 26 4 40-24 70-60 74z" fill="#2a1d44"/>
-    <path d="M110 76C84 46 48 52 44 94c-2 30 18 52 44 58z" fill="#3b2a58" opacity=".9"/>
-    <path d="M110 76c26-30 62-24 66 18 2 30-18 52-44 58z" fill="#3b2a58" opacity=".9"/>
-    <path d="M44 96l-14-8 2 14-12 3 16 8M176 96l14-8-2 14 12 3-16 8" fill="#4a3468"/>
-    <path d="M110 110c-20 0-34 14-34 34 0 24 16 42 34 42s34-18 34-42c0-20-14-34-34-34z" fill="url(#drBody)"/>
-    <path d="M110 66c-24 0-42 16-42 38 0 20 16 34 42 36 26-2 42-16 42-36 0-22-18-38-42-38z" fill="url(#drBody)"/>
-    <path d="M78 56c-8-18-4-30 6-34 0 14 6 22 14 26z" fill="#4a3468"/>
-    <path d="M142 56c8-18 4-30-6-34 0 14-6 22-14 26z" fill="#4a3468"/>
-    <path d="M86 62c-4-16 2-26 10-30 0 12 4 20 10 24z" fill="#6a4a92"/>
-    <path d="M134 62c4-16-2-26-10-30 0 12-4 20-10 24z" fill="#6a4a92"/>
-    <path d="M92 82c7-7 16-7 23 0-7 8-16 8-23 0z" fill="#c48bff"/>
-    <path d="M105 82c7-7 16-7 23 0-7 8-16 8-23 0z" fill="#c48bff"/>
-    <ellipse cx="100" cy="82" rx="2.4" ry="5" fill="#1a0d26"/><ellipse cx="120" cy="82" rx="2.4" ry="5" fill="#1a0d26"/>
-    <path d="M96 104c9 10 25 10 34 0" stroke="#120b1d" stroke-width="4" fill="none"/>
-    <path d="M100 108l4 10 4-8 5 9 5-9 4 8 4-10z" fill="#f0e6ff"/>
-    <path d="M64 150c-10 18-8 32 4 42M156 150c10 18 8 32-4 42" stroke="#2a1d44" stroke-width="8" fill="none" stroke-linecap="round"/>
-    <path d="M110 128v46M96 140l-8 40M124 140l8 40" stroke="#4a3468" stroke-width="2.5" opacity=".8"/>`;
+    <circle cx="110" cy="94" r="100" fill="url(#gGlow)"/>
+    <ellipse cx="110" cy="204" rx="70" ry="8" fill="#000" opacity=".5"/>
+    <path d="M94 112C68 84 34 66 10 68c8 28 26 54 54 68 10 5 22 7 30 4z" fill="#241735" stroke="#6a4a92" stroke-width="1.6"/>
+    <path d="M126 112c26-28 60-46 84-44-8 28-26 54-54 68-10 5-22 7-30 4z" fill="#241735" stroke="#6a4a92" stroke-width="1.6"/>
+    <path d="M92 112C70 90 44 74 20 72M92 114c-10 20-12 40-10 58M128 112c22-22 48-38 72-40M128 114c10 20 12 40 10 58" stroke="#7b57ad" stroke-width="2" fill="none" opacity=".7"/>
+    <path d="M110 118c-26 8-40 32-40 58 0 18 18 30 40 30s40-12 40-30c0-26-14-50-40-58z" fill="#2a1d44" stroke="#5a3f8f" stroke-width="1.6"/>
+    <path d="M96 146c9 7 19 7 28 0M100 162c7 5 13 5 20 0" stroke="#4a3468" stroke-width="2.2" fill="none"/>
+    <path d="M110 38c-28 0-44 20-44 42 0 13 6 23 15 29l29 17 29-17c9-6 15-16 15-29 0-22-16-42-44-42z" fill="url(#drBody)" stroke="#7b57ad" stroke-width="1.8"/>
+    <path d="M80 54c-14-14-18-30-10-38 4 13 13 22 23 27z" fill="#6a4a92" stroke="#a07cd6" stroke-width="1.2"/>
+    <path d="M140 54c14-14 18-30 10-38-4 13-13 22-23 27z" fill="#6a4a92" stroke="#a07cd6" stroke-width="1.2"/>
+    <path d="M84 74c10-6 22-6 30 2-10 3-20 2-30-2z" fill="#5a3f8f"/>
+    <path d="M136 74c-10-6-22-6-30 2 10 3 20 2 30-2z" fill="#5a3f8f"/>
+    <path d="M88 84c6-7 16-7 22 0-6 8-16 8-22 0z" fill="#d4a3ff"/>
+    <path d="M110 84c6-7 16-7 22 0-6 8-16 8-22 0z" fill="#d4a3ff"/>
+    <ellipse cx="99" cy="84" rx="2.2" ry="5.2" fill="#160a24"/>
+    <ellipse cx="121" cy="84" rx="2.2" ry="5.2" fill="#160a24"/>
+    <circle cx="102" cy="99" r="1.8" fill="#160a24"/><circle cx="118" cy="99" r="1.8" fill="#160a24"/>
+    <path d="M94 106c10 7 22 7 32 0-2 9-7 14-16 14s-14-5-16-14z" fill="#120b1d"/>
+    <path d="M99 108l3 7 3-6 3 6 3-6 3 6 3-7" stroke="#f0e6ff" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+    <path d="M58 156c-8 16-6 28 4 36M162 156c8 16 6 28-4 36" stroke="#2a1d44" stroke-width="7" fill="none" stroke-linecap="round"/>`;
   },
 };

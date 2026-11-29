@@ -189,7 +189,10 @@ function makeMapOptions(){
   const opts = cand.slice(0, 3);
   if(!opts.some(o => o.type === 'battle' || o.type === 'elite')) opts[2] = { type: 'battle' };
   opts.forEach(o => {
-    if(o.type === 'battle') o.enemy = pickOne(FLOOR_POOL[f] || FLOOR_POOL[5]);
+    if(o.type === 'battle'){
+      const pool = (FLOOR_POOL[f] || FLOOR_POOL[5]).filter(id => !opts.some(x => x.enemy === id));
+      o.enemy = pickOne(pool.length ? pool : (FLOOR_POOL[f] || FLOOR_POOL[5]));
+    }
     if(o.type === 'elite'){
       const elites = ['gumiho', 'hunter'];
       o.enemy = pickOne(elites);
@@ -237,7 +240,7 @@ function renderMap(){
       ic = 'i-rune'; title = '수상한 기운'; desc = '알 수 없는 사건 · 선택에 따라 보상';
     }
     btn.className = cls;
-    btn.innerHTML = `<div class="node-ic"><svg class="icon"><use href="#i-${ic}"/></svg></div>
+    btn.innerHTML = `<div class="node-ic"><svg class="icon"><use href="#${ic}"/></svg></div>
       <div class="node-tx"><b>${title}</b><span>${desc}</span></div>`;
     btn.addEventListener('click', () => handleNode(o));
     wrap.appendChild(btn);
@@ -713,9 +716,9 @@ function renderShop(){
     let ic = 'i-sword', name = '', desc = '';
     if(it.kind === 'card'){
       const d = CARDS[it.id];
-      ic = 'i-' + d.icon; name = d.name + ' (카드)'; desc = d.desc(false) + ` · 코스트 ${d.cost}`;
+      ic = d.icon; name = d.name + ' (카드)'; desc = d.desc(false) + ` · 코스트 ${d.cost}`;
     } else {
-      ic = 'i-' + RELICS[it.id].icon; name = RELICS[it.id].name + ' (유물)'; desc = RELICS[it.id].desc;
+      ic = RELICS[it.id].icon; name = RELICS[it.id].name + ' (유물)'; desc = RELICS[it.id].desc;
     }
     row.innerHTML = `<div class="si-ic"><svg class="icon"><use href="#i-${ic}"/></svg></div>
       <div class="si-tx"><b>${name}</b><span>${desc}</span></div>`;
@@ -886,21 +889,19 @@ function renderIntent(){
     cls += ' attack'; ic = 'i-sword';
     const d = previewEnemyDamage(m);
     val = (m.hits && m.hits > 1) ? `${d}<span class="hit">×${m.hits}</span>` : `${d}`;
-    label = m.hits > 1 ? '연격' : '공격';
   } else if(m.kind === 'defend'){
-    cls += ' defend'; ic = 'i-shield'; label = '방어'; val = String(m.block || 0);
+    cls += ' defend'; ic = 'i-shield'; val = String(m.block || 0);
   } else if(m.kind === 'buff'){
-    cls += ' buff'; ic = 'i-up'; label = '강화';
+    cls += ' buff'; ic = 'i-up';
     val = '+' + (m.self && m.self.strength ? m.self.strength : 0);
   } else if(m.kind === 'debuff'){
-    cls += ' debuff'; ic = 'i-down'; label = '약화';
+    cls += ' debuff'; ic = 'i-down';
     const k = m.player ? Object.keys(m.player)[0] : 'weak';
     val = (STATUS_META[k] ? STATUS_META[k].label : '') + ' ' + (m.player ? m.player[k] : '');
   }
   el.intentBox.className = cls;
-  el.intentBox.innerHTML = `<span class="ib-ic"><svg class="icon"><use href="#i-${ic}"/></svg></span>
-    <span class="ib-t">${label}</span><b class="ib-v">${val}</b>
-    <span class="hit" style="opacity:.75">${m.name && label !== m.name ? m.name : ''}</span>`;
+  el.intentBox.innerHTML = `<span class="ib-ic"><svg class="icon"><use href="#${ic}"/></svg></span>
+    <span class="ib-t">${label}</span><b class="ib-v">${val}</b>`;
 }
 
 function renderBattle(){
@@ -932,7 +933,7 @@ function renderBattle(){
   el.pBlock.classList.toggle('hide', !p.block);
   el.pBlock.querySelector('span').textContent = p.block;
 
-  $('#btnPiles').innerHTML = `<b>${b.draw.length}·${b.discard.length}·${b.hand.length}</b>뽑·버·손`;
+  $('#btnPiles').innerHTML = `<b>${b.draw.length}·${b.discard.length}·${b.hand.length}</b><span>뽑·버·손</span>`;
 
   el.relicRow.innerHTML = S.relics.length
     ? S.relics.map(id => `<span class="relic" title="${RELICS[id].name}"><svg class="icon"><use href="#i-${RELICS[id].icon}"/></svg></span>`).join('')
