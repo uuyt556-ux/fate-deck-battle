@@ -33,7 +33,9 @@ const ART_DEFS = `
 
 function enemySVG(kind){
   const inner = ART[kind] ? ART[kind]() : ART.dokkaebi();
-  return `<svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><defs>${ART_DEFS}</defs>${inner}</svg>`;
+  const k = (kind === 'dragon') ? 1 : 1.16;
+  return `<svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><defs>${ART_DEFS}</defs>` +
+    `<g transform="translate(110 108) scale(${k}) translate(-110 -108)">${inner}</g></svg>`;
 }
 
 const ART = {
