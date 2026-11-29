@@ -597,7 +597,7 @@ function winBattle(){
   b.phase = 'over';
   b.hand = [];
   S.stats.kills++;
-  if(e.def.tier === 'elite') S.stats.elites++;
+  if(e.def.tier === 'elite' || e.def.tier === 'boss') S.stats.elites++;
   SFX.play('win');
   renderBattle();
   if(e.def.boss){
@@ -773,10 +773,10 @@ function showEvent(){
     `<svg class="icon"><use href="#i-${ev.icon || 'rune'}"/></svg>`;
   const wrap = $('#eventChoices');
   wrap.innerHTML = '';
-  ev.choices.forEach(ch => {
+  ev.choices.forEach((ch, i) => {
     const btn = document.createElement('button');
     btn.className = 'choice';
-    btn.innerHTML = `<div class="choice-ic"><svg class="icon"><use href="#i-${ev.icon || 'rune'}"/></svg></div>
+    btn.innerHTML = `<div class="choice-ic"><b style="font-family:'Gowun Batang',serif;font-size:17px;color:#e9c979">${i+1}</b></div>
       <div class="choice-tx"><b>${ch.label}</b><span>${ch.desc}</span></div>`;
     btn.addEventListener('click', () => {
       wrap.querySelectorAll('button').forEach(b => b.disabled = true);
@@ -861,7 +861,7 @@ function renderHand(){
     return;
   }
   const n = b.hand.length;
-  const overlap = n <= 4 ? -8 : n === 5 ? -22 : n === 6 ? -28 : -32;
+  const overlap = n <= 4 ? -8 : n === 5 ? -25 : n === 6 ? -30 : -34;
   b.hand.forEach((c, i) => {
     const d = CARDS[c.id];
     const affordable = S.player.energy >= d.cost;

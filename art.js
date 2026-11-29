@@ -225,13 +225,15 @@ const ART = {
     <path d="M92 116C68 94 42 78 18 76M92 118c-10 20-12 42-10 62M128 116c24-22 50-38 74-40M128 118c10 20 12 42 10 62" stroke="#a07cd6" stroke-width="2" fill="none" opacity=".55"/>
     <path d="M110 122c-26 8-40 32-40 56 0 18 18 30 40 30s40-12 40-30c0-24-14-48-40-56z" fill="#241736" stroke="#6a4a92" stroke-width="1.6"/>
     <path d="M96 150c9 7 19 7 28 0M100 168c7 5 13 5 20 0" stroke="#5a3f8f" stroke-width="2.2" fill="none"/>
-    <path d="M82 50c-18-10-28-28-22-40 8 12 18 20 30 26z" fill="#6a4a92" stroke="#b18ce8" stroke-width="1.3"/>
-    <path d="M138 50c18-10 28-28 22-40-8 12-18 20-30 26z" fill="#6a4a92" stroke="#b18ce8" stroke-width="1.3"/>
-    <path d="M110 36c-28 0-44 20-44 42 0 13 6 23 15 29l29 18 29-18c9-6 15-16 15-29 0-22-16-42-44-42z" fill="url(#drHead)" stroke="#b18ce8" stroke-width="1.8"/>
+    <path d="M84 56c-22-4-38-18-42-36 14 12 30 17 46 18z" fill="#6a4a92" stroke="#b18ce8" stroke-width="1.3"/>
+    <path d="M136 56c22-4 38-18 42-36-14 12-30 17-46 18z" fill="#6a4a92" stroke="#b18ce8" stroke-width="1.3"/>
+    <path d="M110 34c-6-8-6-16 0-22 6 6 6 14 0 22z" fill="#8b63c8" stroke="#b18ce8" stroke-width="1"/>
+    <path d="M110 38c-25 0-40 20-40 42 0 13 6 24 15 30l25 17 25-17c9-6 15-17 15-30 0-22-15-42-40-42z" fill="url(#drHead)" stroke="#b18ce8" stroke-width="1.8"/>
+    <path d="M78 66c-8 2-14 8-16 16 6-2 12-2 17 1M142 66c8 2 14 8 16 16-6-2-12-2-17 1" fill="#4a3468" stroke="#8b63c8" stroke-width="1.1"/>
     <path d="M110 84c16 0 27 11 27 24 0 15-12 24-27 24s-27-9-27-24c0-13 11-24 27-24z" fill="#3b2758" stroke="#8b63c8" stroke-width="1.4"/>
     <circle cx="101" cy="100" r="2.4" fill="#120b1d"/><circle cx="119" cy="100" r="2.4" fill="#120b1d"/>
-    <path d="M84 76c7-9 20-9 27 0-7 10-20 10-27 0z" fill="#e6c2ff"/>
-    <path d="M109 76c7-9 20-9 27 0-7 10-20 10-27 0z" fill="#e6c2ff"/>
+    <path d="M85 76c7-7 19-7 25 0-6 8-18 8-25 0z" fill="#e6c2ff"/>
+    <path d="M110 76c7-7 19-7 25 0-6 8-18 8-25 0z" fill="#e6c2ff"/>
     <ellipse cx="96" cy="77" rx="2.4" ry="6" fill="#180c26"/>
     <ellipse cx="124" cy="77" rx="2.4" ry="6" fill="#180c26"/>
     <path d="M99 112c8 5 14 5 22 0-3 10-7 15-11 15s-8-5-11-15z" fill="#100a19"/>
