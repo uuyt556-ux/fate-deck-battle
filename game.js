@@ -833,7 +833,7 @@ function showResult(win){
     <div><span>사용한 카드</span><b>${S.stats.cardsPlayed}</b></div>
     <div><span>누적 피해</span><b>${S.stats.dmg}</b></div>
     <div><span>최종 덱</span><b>${S.deck.length}장</b></div>`;
-  $('#resultBest').innerHTML = `${newBest ? '<b>신기록!</b> ' : ''}최고 기록: <b>${best.floor}층</b> · 적 <b>${best.kills}</b> 처치${best.win ? ' · <b>클리어</b>' : ''}`;
+  $('#resultBest').innerHTML = `${newBest ? '<b>신기록!</b> · ' : ''}최고 기록: <b>${best.floor}층</b> · 적 <b>${best.kills}</b> 처치${best.win ? ' · <b>클리어</b>' : ''}`;
   showScreen('result');
   SFX.play(win ? 'win' : 'lose');
 }
