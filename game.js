@@ -1135,9 +1135,10 @@ function init(){
   $('#btnRestHeal').addEventListener('click', () => {
     const p = S.player;
     const amount = Math.max(1, Math.floor(p.maxHp * 0.3));
+    const before = p.hp;
     heal(amount);
     SFX.play('heal');
-    toast(amount + '의 체력을 회복했습니다');
+    toast(p.hp > before ? (p.hp - before) + '의 체력을 회복했습니다' : '이미 체력이 가득합니다');
     setTimeout(restComplete, 650);
   });
   $('#btnRestSmith').addEventListener('click', () => {

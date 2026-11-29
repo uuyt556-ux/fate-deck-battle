@@ -221,26 +221,23 @@ const ART = {
   dragon(){
     return `
     <circle cx="110" cy="96" r="100" fill="url(#gGlow)"/>
-    <ellipse cx="110" cy="206" rx="70" ry="8" fill="#000" opacity=".5"/>
-    <path d="M94 116C66 86 32 66 8 68c8 28 26 56 56 70 10 5 22 7 30 4z" fill="#35245a" stroke="#8b63c8" stroke-width="1.6"/>
-    <path d="M126 116c28-30 62-50 86-48-8 28-26 56-56 70-10 5-22 7-30 4z" fill="#35245a" stroke="#8b63c8" stroke-width="1.6"/>
-    <path d="M92 116C68 94 42 78 18 76M92 118c-10 20-12 42-10 62M128 116c24-22 50-38 74-40M128 118c10 20 12 42 10 62" stroke="#a07cd6" stroke-width="2" fill="none" opacity=".55"/>
-    <path d="M110 122c-26 8-40 32-40 56 0 18 18 30 40 30s40-12 40-30c0-24-14-48-40-56z" fill="#241736" stroke="#6a4a92" stroke-width="1.6"/>
-    <path d="M96 150c9 7 19 7 28 0M100 168c7 5 13 5 20 0" stroke="#5a3f8f" stroke-width="2.2" fill="none"/>
-    <path d="M84 56c-22-4-38-18-42-36 14 12 30 17 46 18z" fill="#6a4a92" stroke="#b18ce8" stroke-width="1.3"/>
-    <path d="M136 56c22-4 38-18 42-36-14 12-30 17-46 18z" fill="#6a4a92" stroke="#b18ce8" stroke-width="1.3"/>
-    <path d="M110 34c-6-8-6-16 0-22 6 6 6 14 0 22z" fill="#8b63c8" stroke="#b18ce8" stroke-width="1"/>
-    <path d="M110 38c-25 0-40 20-40 42 0 13 6 24 15 30l25 17 25-17c9-6 15-17 15-30 0-22-15-42-40-42z" fill="url(#drHead)" stroke="#b18ce8" stroke-width="1.8"/>
-    <path d="M78 66c-8 2-14 8-16 16 6-2 12-2 17 1M142 66c8 2 14 8 16 16-6-2-12-2-17 1" fill="#4a3468" stroke="#8b63c8" stroke-width="1.1"/>
-    <path d="M110 84c16 0 27 11 27 24 0 15-12 24-27 24s-27-9-27-24c0-13 11-24 27-24z" fill="#3b2758" stroke="#8b63c8" stroke-width="1.4"/>
-    <circle cx="101" cy="100" r="2.4" fill="#120b1d"/><circle cx="119" cy="100" r="2.4" fill="#120b1d"/>
-    <path d="M85 76c7-7 19-7 25 0-6 8-18 8-25 0z" fill="#e6c2ff"/>
-    <path d="M110 76c7-7 19-7 25 0-6 8-18 8-25 0z" fill="#e6c2ff"/>
-    <ellipse cx="96" cy="77" rx="2.4" ry="6" fill="#180c26"/>
-    <ellipse cx="124" cy="77" rx="2.4" ry="6" fill="#180c26"/>
-    <path d="M99 112c8 5 14 5 22 0-3 10-7 15-11 15s-8-5-11-15z" fill="#100a19"/>
-    <path d="M103 114l2 7 2-5 3 5 3-5 2 6 2-6" stroke="#f4ecff" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
-    <path d="M56 158c-8 16-6 28 4 36M164 158c8 16 6 28-4 36" stroke="#2a1d44" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+    <ellipse cx="110" cy="206" rx="66" ry="8" fill="#000" opacity=".5"/>
+    <path d="M86 120C58 92 26 72 6 72c6 30 24 60 54 74 10 5 20 6 26 4z" fill="#35245a" stroke="#8b63c8" stroke-width="1.5"/>
+    <path d="M134 120c28-28 60-48 80-48-6 30-24 60-54 74-10 5-20 6-26 4z" fill="#35245a" stroke="#8b63c8" stroke-width="1.5"/>
+    <path d="M84 120C62 100 38 84 14 82M84 122c-10 22-12 44-10 66M136 120c22-20 46-36 70-38M136 122c10 22 12 44 10 66" stroke="#a07cd6" stroke-width="2" fill="none" opacity=".5"/>
+    <path d="M110 130c-24 8-38 30-38 54 0 16 18 26 38 26s38-10 38-26c0-24-14-46-38-54z" fill="#241736" stroke="#6a4a92" stroke-width="1.6"/>
+    <path d="M96 156c9 7 19 7 28 0M100 174c7 5 13 5 20 0" stroke="#5a3f8f" stroke-width="2.2" fill="none"/>
+    <path d="M64 118l-14-6 8 16zM156 118l14-6-8 16z" fill="#5a3f8f"/>
+    <path d="M74 60C56 46 44 28 44 12c16 14 30 26 44 34z" fill="#6a4a92" stroke="#b18ce8" stroke-width="1.2"/>
+    <path d="M146 60c18-14 30-32 30-48-16 14-30 26-44 34z" fill="#6a4a92" stroke="#b18ce8" stroke-width="1.2"/>
+    <path d="M110 36 150 60 158 96 142 122 110 138 78 122 62 96 70 60z" fill="url(#drHead)" stroke="#b18ce8" stroke-width="1.8"/>
+    <path d="M78 78l24 6-22 8z" fill="#e6c2ff"/>
+    <path d="M142 78l-24 6 22 8z" fill="#e6c2ff"/>
+    <path d="M110 58l-7 12h14z" fill="#8b63c8"/>
+    <path d="M110 92l22 22-22 18-22-18z" fill="#4a3468" stroke="#8b63c8" stroke-width="1.4"/>
+    <circle cx="102" cy="108" r="2" fill="#120b1d"/><circle cx="118" cy="108" r="2" fill="#120b1d"/>
+    <path d="M96 118c9 6 19 6 28 0-3 10-7 16-14 16s-11-6-14-16z" fill="#120b1d"/>
+    <path d="M101 120l3 7 3-6 3 6 3-6 3 7" stroke="#f4ecff" stroke-width="2.2" fill="none" stroke-linejoin="round"/>`;
   },
 };
 
