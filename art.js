@@ -70,10 +70,10 @@ const ART = {
     <ellipse cx="110" cy="202" rx="58" ry="8" fill="#000" opacity=".45"/>
     <path d="M52 198c-10-44 10-82 58-82s68 38 58 82z" fill="url(#wBody)" stroke="#4a4266" stroke-width="1.6"/>
     <path d="M56 200c18-10 34-14 54-14s36 4 54 14" stroke="#1a1526" stroke-width="3" fill="none" opacity=".7"/>
-    <path d="M60 68 72 20l32 38z" fill="#2c2742" stroke="#5a4c7a" stroke-width="1.6"/>
-    <path d="M160 68 148 20l-32 38z" fill="#2c2742" stroke="#5a4c7a" stroke-width="1.6"/>
-    <path d="M70 64 77 38l18 26z" fill="#6b4a6a" opacity=".8"/>
-    <path d="M150 64 143 38l-18 26z" fill="#6b4a6a" opacity=".8"/>
+    <path d="M66 70 73 32l24 36z" fill="#2c2742" stroke="#5a4c7a" stroke-width="1.6"/>
+    <path d="M154 70 147 32l-24 36z" fill="#2c2742" stroke="#5a4c7a" stroke-width="1.6"/>
+    <path d="M73 66 78 42l15 24z" fill="#6b4a6a" opacity=".8"/>
+    <path d="M147 66 142 42l-15 24z" fill="#6b4a6a" opacity=".8"/>
     <path d="M110 52c32 0 50 24 50 48 0 16-8 26-18 30l-32 26-32-26c-10-4-18-14-18-30 0-24 18-48 50-48z" fill="url(#wBody)" stroke="#5a4c7a" stroke-width="1.8"/>
     <path d="M62 96c-12 10-16 24-10 34 9-4 16-14 18-24z" fill="#2c2742" stroke="#4a3a66" stroke-width="1.2"/>
     <path d="M158 96c12 10 16 24 10 34-9-4-16-14-18-24z" fill="#2c2742" stroke="#4a3a66" stroke-width="1.2"/>
