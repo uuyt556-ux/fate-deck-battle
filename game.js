@@ -143,7 +143,7 @@ function cardInner(inst){
     <div class="card-art"><svg class="icon"><use href="#i-${d.icon}"/></svg></div>
     <div class="card-name">${d.name}${inst.up ? '<span class="plus">+</span>' : ''}</div>
     <div class="card-desc">${d.desc(inst.up)}</div>
-    <div class="ctype">${TYPE_LABEL[d.type]}${d.exhaust ? ' · 소모' : ''}</div>`;
+    <div class="ctype">${TYPE_LABEL[d.type]}</div>`;
 }
 
 /* ===================== 게임 시작 ===================== */
