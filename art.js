@@ -26,6 +26,9 @@ const ART_DEFS = `
 <linearGradient id="drBody" x1="0" y1="0" x2="0" y2="1">
   <stop offset="0" stop-color="#3b2a55"/><stop offset="1" stop-color="#0d0817"/>
 </linearGradient>
+<linearGradient id="drHead" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#6b4a9c"/><stop offset="55%" stop-color="#42305f"/><stop offset="1" stop-color="#221635"/>
+</linearGradient>
 `;
 
 function enemySVG(kind){
@@ -215,25 +218,67 @@ const ART = {
 
   dragon(){
     return `
-    <circle cx="110" cy="94" r="100" fill="url(#gGlow)"/>
-    <ellipse cx="110" cy="204" rx="70" ry="8" fill="#000" opacity=".5"/>
-    <path d="M94 112C68 84 34 66 10 68c8 28 26 54 54 68 10 5 22 7 30 4z" fill="#241735" stroke="#6a4a92" stroke-width="1.6"/>
-    <path d="M126 112c26-28 60-46 84-44-8 28-26 54-54 68-10 5-22 7-30 4z" fill="#241735" stroke="#6a4a92" stroke-width="1.6"/>
-    <path d="M92 112C70 90 44 74 20 72M92 114c-10 20-12 40-10 58M128 112c22-22 48-38 72-40M128 114c10 20 12 40 10 58" stroke="#7b57ad" stroke-width="2" fill="none" opacity=".7"/>
-    <path d="M110 118c-26 8-40 32-40 58 0 18 18 30 40 30s40-12 40-30c0-26-14-50-40-58z" fill="#2a1d44" stroke="#5a3f8f" stroke-width="1.6"/>
-    <path d="M96 146c9 7 19 7 28 0M100 162c7 5 13 5 20 0" stroke="#4a3468" stroke-width="2.2" fill="none"/>
-    <path d="M110 38c-28 0-44 20-44 42 0 13 6 23 15 29l29 17 29-17c9-6 15-16 15-29 0-22-16-42-44-42z" fill="url(#drBody)" stroke="#7b57ad" stroke-width="1.8"/>
-    <path d="M80 54c-14-14-18-30-10-38 4 13 13 22 23 27z" fill="#6a4a92" stroke="#a07cd6" stroke-width="1.2"/>
-    <path d="M140 54c14-14 18-30 10-38-4 13-13 22-23 27z" fill="#6a4a92" stroke="#a07cd6" stroke-width="1.2"/>
-    <path d="M84 74c10-6 22-6 30 2-10 3-20 2-30-2z" fill="#5a3f8f"/>
-    <path d="M136 74c-10-6-22-6-30 2 10 3 20 2 30-2z" fill="#5a3f8f"/>
-    <path d="M88 84c6-7 16-7 22 0-6 8-16 8-22 0z" fill="#d4a3ff"/>
-    <path d="M110 84c6-7 16-7 22 0-6 8-16 8-22 0z" fill="#d4a3ff"/>
-    <ellipse cx="99" cy="84" rx="2.2" ry="5.2" fill="#160a24"/>
-    <ellipse cx="121" cy="84" rx="2.2" ry="5.2" fill="#160a24"/>
-    <circle cx="102" cy="99" r="1.8" fill="#160a24"/><circle cx="118" cy="99" r="1.8" fill="#160a24"/>
-    <path d="M94 106c10 7 22 7 32 0-2 9-7 14-16 14s-14-5-16-14z" fill="#120b1d"/>
-    <path d="M99 108l3 7 3-6 3 6 3-6 3 6 3-7" stroke="#f0e6ff" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
-    <path d="M58 156c-8 16-6 28 4 36M162 156c8 16 6 28-4 36" stroke="#2a1d44" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+    <circle cx="110" cy="96" r="100" fill="url(#gGlow)"/>
+    <ellipse cx="110" cy="206" rx="70" ry="8" fill="#000" opacity=".5"/>
+    <path d="M94 116C66 86 32 66 8 68c8 28 26 56 56 70 10 5 22 7 30 4z" fill="#35245a" stroke="#8b63c8" stroke-width="1.6"/>
+    <path d="M126 116c28-30 62-50 86-48-8 28-26 56-56 70-10 5-22 7-30 4z" fill="#35245a" stroke="#8b63c8" stroke-width="1.6"/>
+    <path d="M92 116C68 94 42 78 18 76M92 118c-10 20-12 42-10 62M128 116c24-22 50-38 74-40M128 118c10 20 12 42 10 62" stroke="#a07cd6" stroke-width="2" fill="none" opacity=".55"/>
+    <path d="M110 122c-26 8-40 32-40 56 0 18 18 30 40 30s40-12 40-30c0-24-14-48-40-56z" fill="#241736" stroke="#6a4a92" stroke-width="1.6"/>
+    <path d="M96 150c9 7 19 7 28 0M100 168c7 5 13 5 20 0" stroke="#5a3f8f" stroke-width="2.2" fill="none"/>
+    <path d="M82 50c-18-10-28-28-22-40 8 12 18 20 30 26z" fill="#6a4a92" stroke="#b18ce8" stroke-width="1.3"/>
+    <path d="M138 50c18-10 28-28 22-40-8 12-18 20-30 26z" fill="#6a4a92" stroke="#b18ce8" stroke-width="1.3"/>
+    <path d="M110 36c-28 0-44 20-44 42 0 13 6 23 15 29l29 18 29-18c9-6 15-16 15-29 0-22-16-42-44-42z" fill="url(#drHead)" stroke="#b18ce8" stroke-width="1.8"/>
+    <path d="M110 84c16 0 27 11 27 24 0 15-12 24-27 24s-27-9-27-24c0-13 11-24 27-24z" fill="#3b2758" stroke="#8b63c8" stroke-width="1.4"/>
+    <circle cx="101" cy="100" r="2.4" fill="#120b1d"/><circle cx="119" cy="100" r="2.4" fill="#120b1d"/>
+    <path d="M84 76c7-9 20-9 27 0-7 10-20 10-27 0z" fill="#e6c2ff"/>
+    <path d="M109 76c7-9 20-9 27 0-7 10-20 10-27 0z" fill="#e6c2ff"/>
+    <ellipse cx="96" cy="77" rx="2.4" ry="6" fill="#180c26"/>
+    <ellipse cx="124" cy="77" rx="2.4" ry="6" fill="#180c26"/>
+    <path d="M99 112c8 5 14 5 22 0-3 10-7 15-11 15s-8-5-11-15z" fill="#100a19"/>
+    <path d="M103 114l2 7 2-5 3 5 3-5 2 6 2-6" stroke="#f4ecff" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+    <path d="M56 158c-8 16-6 28 4 36M164 158c8 16 6 28-4 36" stroke="#2a1d44" stroke-width="7" fill="none" stroke-linecap="round"/>`;
   },
 };
+
+
+/* ===================== 타이틀 엠블럼 ===================== */
+function titleEmblem(){
+  let runes = '';
+  for(let i=0;i<24;i++){
+    const a = (i/24)*Math.PI*2;
+    const r1 = i%3===0 ? 78 : 83, r2 = 92;
+    const x1 = 110+Math.cos(a)*r1, y1 = 110+Math.sin(a)*r1;
+    const x2 = 110+Math.cos(a)*r2, y2 = 110+Math.sin(a)*r2;
+    runes += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#c9a45e" stroke-width="${i%3===0?2.4:1.1}" opacity="${i%3===0?0.85:0.4}"/>`;
+  }
+  return `<svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="emGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#f0c875" stop-opacity=".35"/>
+        <stop offset="55%" stop-color="#8b5fd0" stop-opacity=".16"/>
+        <stop offset="100%" stop-color="#0a0910" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="emBlade" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#f7efd2"/><stop offset="45%" stop-color="#fffdf5"/><stop offset="100%" stop-color="#b99a55"/>
+      </linearGradient>
+      <linearGradient id="emGold" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f5dc9c"/><stop offset="60%" stop-color="#d3ac55"/><stop offset="1" stop-color="#8d6a22"/>
+      </linearGradient>
+    </defs>
+    <circle cx="110" cy="110" r="104" fill="url(#emGlow)"/>
+    <circle cx="110" cy="110" r="96" fill="none" stroke="#8b6a2a" stroke-width="1.2" opacity=".55"/>
+    <circle cx="110" cy="110" r="72" fill="none" stroke="#c9a45e" stroke-width="1.4" opacity=".5"/>
+    ${runes}
+    <g transform="rotate(45 110 110)">
+      <rect x="103" y="44" width="14" height="104" rx="3" fill="url(#emBlade)" opacity=".95"/>
+      <rect x="103" y="44" width="14" height="104" rx="3" fill="none" stroke="#fff8e0" stroke-width="1" opacity=".8"/>
+      <path d="M103 44 L110 26 L117 44 z" fill="url(#emBlade)"/>
+      <rect x="88" y="146" width="44" height="10" rx="4" fill="url(#emGold)"/>
+      <rect x="105" y="156" width="10" height="30" rx="4" fill="#4a2c1c"/>
+      <circle cx="110" cy="192" r="8" fill="url(#emGold)"/>
+      <path d="M110 200c-3 8-9 12-16 14" stroke="#c9a45e" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <circle cx="110" cy="110" r="34" fill="none" stroke="#c9a45e" stroke-width="1.2" opacity=".65"/>
+    <path d="M110 88l4.5 9.5 10.5 1.4-7.6 7.3 1.8 10.4-9.2-5-9.2 5 1.8-10.4-7.6-7.3 10.5-1.4z" fill="#f0cf82" opacity=".9"/>
+  </svg>`;
+}

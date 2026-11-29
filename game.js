@@ -1112,7 +1112,7 @@ function updateMuteBtns(){
 
 /* ===================== 초기화 ===================== */
 function init(){
-  $('#titleArt').innerHTML = enemySVG('dragon');
+  $('#titleArt').innerHTML = titleEmblem();
   showTitle();
 
   $('#btnStart').addEventListener('click', () => { SFX.play('select'); newGame(); });
